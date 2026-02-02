@@ -1,0 +1,53 @@
+/* =========================
+   VARIABLES & RESET
+========================= */
+:root {
+  /* Colors */
+  --bg: #0b0f19;
+  --bg2: #0f1629;
+  --card: rgba(255, 255, 255, 0.06);
+  --border: rgba(255, 255, 255, 0.12);
+  --text: rgba(255, 255, 255, 0.92);
+  --muted: rgba(255, 255, 255, 0.70);
+  --accent: #7c5cff;
+  --accent2: #24d3ee;
+
+  /* Styling */
+  --radius: 18px;
+  --shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  --container: 1120px;
+
+  /* Transitions */
+  --transition: 0.2s ease;
+}
+
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: var(--text);
+  background: radial-gradient(1200px 600px at 20% 10%, rgba(124, 92, 255, 0.25), transparent 60%),
+              radial-gradient(1000px 500px at 80% 20%, rgba(36, 211, 238, 0.18), transparent 55%),
+              linear-gradient(180deg, var(--bg), var(--bg2));
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}

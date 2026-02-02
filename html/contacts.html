@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio | Contact</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+<header class="header">
+  <nav class="nav container">
+    <a class="logo" href="index.html">MyPortfolio</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a class="active" href="contacts.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Get In Touch</h2>
+      <p>Feel free to reach out for collaborations or just a friendly chat.</p>
+    </div>
+    
+    <div class="contact-grid">
+      <form class="card" action="https://formsubmit.co/sebasraster10@gmail.com" method="POST">
+        <h3>Contact Me</h3>
+
+        <input type="text" name="name" placeholder="Name" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <textarea name="message" placeholder="Message" rows="5" required></textarea>
+
+        <!-- FormSubmit Configuration -->
+        <input type="hidden" name="_subject" value="New contact from Portfolio!">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://sebasparra.lat/html/contacts.html">
+
+        <button class="btn primary" type="submit">Send Message</button>
+      </form>
+
+      <div class="card contact-info">
+        <h3>Information</h3>
+        <div class="info-list">
+          <div class="info-item">
+            <span class="info-label">Email</span>
+            <a href="mailto:sebasraster10@gmail.com">sebasraster10@gmail.com</a>
+          </div>
+          <div class="info-item">
+            <span class="info-label">GitHub</span>
+            <a href="https://github.com/Sebas-Parra" target="_blank">github.com/Sebas-Parra</a>
+          </div>
+          <div class="info-item">
+            <span class="info-label">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/sebas-parra-8447542a6/" target="_blank">linkedin.com/in/sebas-parra</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>© 2026 Sebastián Parra</p>
+</footer>
+
+</body>
+</html>

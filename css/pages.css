@@ -1,0 +1,176 @@
+/* =========================
+   PAGE-SPECIFIC STYLES
+========================= */
+
+/* Skills Page */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.skills-grid .card {
+  transition: var(--transition);
+}
+
+.skills-grid .card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+.skills-grid h3 {
+  font-size: 1.15rem;
+  margin-bottom: 4px;
+}
+
+/* Hobbies Grid - 2 columns for better layout */
+.hobbies-grid {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.hobbies-grid .card {
+  padding: 24px;
+}
+
+.hobbies-grid .card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.hobbies-grid .card p {
+  line-height: 1.6;
+}
+
+/* Projects Page */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.project-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+}
+
+.project-card:hover {
+  transform: translateY(-3px);
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(124, 92, 255, 0.25);
+}
+
+.project-top h3 {
+  font-size: 1.25rem;
+  letter-spacing: -0.01em;
+}
+
+.project-desc {
+  color: var(--muted);
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.project-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+/* Contact Page */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 16px;
+}
+
+.form label {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 14px;
+  font-weight: 700;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+  color: rgba(255, 255, 255, 0.92);
+  outline: none;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: var(--transition);
+  margin-bottom: 16px;
+}
+
+input:focus,
+textarea:focus {
+  border-color: rgba(36, 211, 238, 0.55);
+  box-shadow: 0 0 0 4px rgba(36, 211, 238, 0.12);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.form-note {
+  margin-top: 12px;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 0.92rem;
+}
+
+.contact-info h3 {
+  font-size: 1.25rem;
+}
+
+.info-list {
+  margin-top: 14px;
+  display: grid;
+  gap: 12px;
+}
+
+.info-item {
+  padding: 12px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  transition: var(--transition);
+}
+
+.info-item:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(124, 92, 255, 0.25);
+}
+
+.info-label {
+  display: block;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+}
+
+.info-item a {
+  color: rgba(255, 255, 255, 0.92);
+  font-weight: 700;
+}
+
+.info-item a:hover {
+  text-decoration: underline;
+  color: var(--accent2);
+}
